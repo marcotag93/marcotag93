@@ -7,7 +7,7 @@
 <a href="https://github.com/marcotag93/marcotag93">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marcotag93/marcotag93/main/dark_mode.svg">
-    <img alt="Marco Tagliaferri — PhD Candidate in Cognitive Neuroscience (CIMeC). Research: diffusion imaging, tractography, TMS, EEG, data analysis." src="https://raw.githubusercontent.com/marcotag93/marcotag93/main/light_mode.svg">
+    <img alt="Marco Tagliaferri — PhD, Neuroscience (CIMeC). Research: diffusion imaging, tractography, TMS, EEG, data analysis." src="https://raw.githubusercontent.com/marcotag93/marcotag93/main/light_mode.svg">
   </picture>
 </a>
 
