@@ -4,6 +4,11 @@
   is his work; the profile content in the card below is Marco Tagliaferri's own.
 -->
 
+```
+$ whoami
+Marco Tagliaferri — neuroscientist, usually trying to reverse-engineer the brain instead of sleeping.
+```
+
 <a href="https://github.com/marcotag93/marcotag93">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marcotag93/marcotag93/main/dark_mode.svg">
