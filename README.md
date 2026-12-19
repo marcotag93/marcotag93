@@ -16,4 +16,20 @@ Marco Tagliaferri — neuroscientist, usually trying to reverse-engineer the bra
   </picture>
 </a>
 
-**[Google Scholar](https://scholar.google.com/citations?user=59ttOFMAAAAJ&hl=it)** · **[ORCID](https://orcid.org/0000-0002-1800-3977)** · **[ResearchGate](https://www.researchgate.net/profile/Marco-Tagliaferri-3)** · **[LinkedIn](https://www.linkedin.com/in/marco-tagliaferri1/)** · **[marco.tagliaferri@unitn.it](mailto:marco.tagliaferri@unitn.it)**
+<p align="center">
+  <a href="https://scholar.google.com/citations?user=59ttOFMAAAAJ&amp;hl=it"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/links/google-scholar-dark.svg">
+    <img alt="Google Scholar" src="assets/links/google-scholar-light.svg"></picture></a>
+  <a href="https://orcid.org/0000-0002-1800-3977"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/links/orcid-dark.svg">
+    <img alt="ORCID" src="assets/links/orcid-light.svg"></picture></a>
+  <a href="https://www.researchgate.net/profile/Marco-Tagliaferri-3"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/links/researchgate-dark.svg">
+    <img alt="ResearchGate" src="assets/links/researchgate-light.svg"></picture></a>
+  <a href="https://www.linkedin.com/in/marco-tagliaferri1/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/links/linkedin-dark.svg">
+    <img alt="LinkedIn" src="assets/links/linkedin-light.svg"></picture></a>
+  <a href="mailto:marco.tagliaferri@unitn.it"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/links/email-dark.svg">
+    <img alt="Email" src="assets/links/email-light.svg"></picture></a>
+</p>
